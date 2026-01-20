@@ -1,0 +1,6 @@
+// 반응형 1024px
+@include respond(desktop){}
+// 반응형 768px
+@include respond(tablet){}
+// 반응형 480px
+@include respond(mobile){}
